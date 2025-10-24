@@ -1,0 +1,70 @@
+/*
+==========
+Fonts
+==========
+*/
+
+/*
+==========
+Variables
+==========
+*/
+
+:roots {
+  --clr-white: #fff;
+  --clr-dark: #000000;
+
+  --container-max: 1300px;
+  --gutter: clamp(16px, 4vw, 40px);
+}
+
+/*
+==========
+Global Styles
+==========
+*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+::after,
+::before {
+  margin: 0;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+body {
+}
+
+.container {
+  min-height: 100vh;
+  width: auto;
+  background-color: var(--clr-white);
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: 0;
+  height: min-content;
+  justify-content: flex-start;
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+  padding: 0 40px;
+}
+
+/*
+==========
+Navbar
+==========
+*/
+.nav {
+  background-color: rgb(47, 248, 57);
+}
+
+/*
+==========
+
+==========
+*/
